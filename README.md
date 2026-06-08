@@ -1,2 +1,2 @@
-# PROGBR-JWT
+# AUTH-JWT
 API de autenticação com JWT
